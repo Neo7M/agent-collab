@@ -1,0 +1,24 @@
+name: 推到 Docker Hub
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: docker-hub
+  cancel-in-progress: false
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    env:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: build 映像檔
+        run: docker build -t "$DOCKERHUB_USERNAME/agent-collab-site:latest" .
+      - name: 登入 Docker Hub
+        env:
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: printf '%s' "$DOCKERHUB_TOKEN" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+      - name: 推到 Docker Hub
+        run: docker push "$DOCKERHUB_USERNAME/agent-collab-site:latest"
