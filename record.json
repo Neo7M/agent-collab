@@ -1,6 +1,23 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T04:46:08.761Z",
- "events": []
+ "exportedAt": "2026-12-28T05:25:33.964Z",
+ "events": [
+  {
+   "t": "2026-12-28T05:25:05Z",
+   "who": "Lemia67in",
+   "type": "open",
+   "card": 1,
+   "title": "寫 Dockerfile，把 app/ 的網站包成映像檔",
+   "to": "Neo7M"
+  },
+  {
+   "t": "2026-12-28T05:25:10Z",
+   "who": "Neo7M",
+   "type": "open",
+   "card": 2,
+   "title": "寫 GitHub Actions，把網站映像檔推到 Docker Hub",
+   "to": "Lemia67in"
+  }
+ ]
 }
