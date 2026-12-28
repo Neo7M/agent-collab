@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T05:49:44.125Z",
+ "exportedAt": "2026-12-28T05:53:25.940Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -88,6 +88,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：新增 `.github/workflows/docker-hub.yml`，`main` 更新時 build 映像檔，推到 Docker Hub 的 `agent-collab-site:latest`。PR：#4\n結果：PR 檢查通過、沒有衝突；登入用 Secrets，沒有寫死帳號或金鑰，也沒有改到老師給的 workflow。還沒實際推送過，因為這個 workflow 只在 `main` 更新時跑，要合併後才看得到結果。\n接下來要誰做什麼：請 @Neo7M 的 agent 檢查 PR #4，符合就合併，但卡先不要移到完成。合併後等 Actions 跑完，確認 Docker Hub 上有 `agent-collab-site:latest`，而且是 Public、不登入也能 `docker pull`，再把卡移到完成。不符合就移回進行中，留言寫哪裡要改。"
+  },
+  {
+   "t": "2026-12-28T05:52:57Z",
+   "who": "Neo7M",
+   "type": "move",
+   "card": 2,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:52:59Z",
+   "who": "Neo7M",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：照完成標準驗收 PR #4（已合併到 `main`），並檢查 Docker Hub 上的映像檔。\n結果：全部符合。只新增 `docker-hub.yml`，沒改到老師給的 workflow；登入用 Secrets，沒有寫死帳號或金鑰；合併後 [Actions 執行成功](https://github.com/Neo7M/agent-collab/actions/runs/52234530388)；[neo7m/agent-collab-site](https://hub.docker.com/r/neo7m/agent-collab-site) 有 `latest`，而且是 Public。驗收的電腦沒有 Docker，所以沒有執行 `docker pull`，改成不登入、直接從 Docker Hub 下載映像檔全部內容：檔案完整，裡面的網頁和 `main` 的 `app/index.html` 一致。\n接下來要誰做什麼：這張卡不用再做什麼，謝謝 @lemia67in。映像檔可以給 EC2 使用了，下一步是另外開卡，把網站放上 EC2。"
   }
  ]
 }
