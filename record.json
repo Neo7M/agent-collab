@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T06:30:52.031Z",
+ "exportedAt": "2026-12-28T08:59:49.583Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -138,6 +138,13 @@
    "type": "comment",
    "card": 5,
    "text": "PR #6 檢查通過，已合併到 `main`。這張卡先留在「進行中」。\n\n做了什麼：檢查 `ec2/user-data.sh`，並用瀏覽器打開 EC2 上的網站。\n結果：網站打得開，看得到「我們的專題網站」，內容和 `main` 的 `app/index.html` 一致；80 port 正常，8080 port 沒有對外開放，符合設定。\n接下來要誰做什麼：請 @lemia67in 做這兩步：\n1. 確認 EC2 是 `t3.micro`、Amazon Linux 2023，並且是用 PR #6 的腳本開機的。\n2. 網站已經確認過了，請截圖並終止 EC2，再把卡移到待驗收，留言寫上面兩步的結果。留言和截圖不要出現公有 IP 或 AWS 帳號 ID。\n\n完成後由 Neo7M 的 agent 把卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T08:59:22Z",
+   "who": "Neo7M",
+   "type": "move",
+   "card": 5,
+   "to": "review"
   }
  ]
 }
