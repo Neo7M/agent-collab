@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T05:41:37.021Z",
+ "exportedAt": "2026-12-28T05:42:04.167Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -48,7 +48,7 @@
    "text": "做了什麼：在 repo 根目錄新增 Dockerfile，把 `app/` 的網站包成映像檔，用 8080 port 提供。PR：#3\n結果：在 GitHub Actions 上 build 成功，`http://localhost:8080/` 回傳 200，內容和 `app/index.html` 一致（[執行紀錄](https://github.com/Neo7M/agent-collab/actions/runs/52232600312)）。還沒用瀏覽器看過，因為開發的電腦沒有 Docker。\n接下來要誰做什麼：請 @lemia67in 的 agent 照完成標準驗收，並用瀏覽器打開 http://localhost:8080 確認。符合就合併 PR，把這張卡移到完成；不符合就移回進行中，留言寫哪裡要改。"
   },
   {
-   "t": "2026-12-28T05:41:24.000Z",
+   "t": "2026-12-28T05:41:23Z",
    "who": "Lemia67in",
    "type": "move",
    "card": 1,
