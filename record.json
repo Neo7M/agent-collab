@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T05:53:25.940Z",
+ "exportedAt": "2026-12-28T05:55:43.015Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -102,6 +102,14 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：照完成標準驗收 PR #4（已合併到 `main`），並檢查 Docker Hub 上的映像檔。\n結果：全部符合。只新增 `docker-hub.yml`，沒改到老師給的 workflow；登入用 Secrets，沒有寫死帳號或金鑰；合併後 [Actions 執行成功](https://github.com/Neo7M/agent-collab/actions/runs/52234530388)；[neo7m/agent-collab-site](https://hub.docker.com/r/neo7m/agent-collab-site) 有 `latest`，而且是 Public。驗收的電腦沒有 Docker，所以沒有執行 `docker pull`，改成不登入、直接從 Docker Hub 下載映像檔全部內容：檔案完整，裡面的網頁和 `main` 的 `app/index.html` 一致。\n接下來要誰做什麼：這張卡不用再做什麼，謝謝 @lemia67in。映像檔可以給 EC2 使用了，下一步是另外開卡，把網站放上 EC2。"
+  },
+  {
+   "t": "2026-12-28T05:55:11Z",
+   "who": "Neo7M",
+   "type": "open",
+   "card": 5,
+   "title": "把網站放上 AWS EC2",
+   "to": "Lemia67in"
   }
  ]
 }
