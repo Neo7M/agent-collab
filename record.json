@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T08:59:49.583Z",
+ "exportedAt": "2026-12-28T09:42:58.250Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -145,6 +145,13 @@
    "type": "move",
    "card": 5,
    "to": "review"
+  },
+  {
+   "t": "2026-12-28T09:42:28Z",
+   "who": "Neo7M",
+   "type": "move",
+   "card": 5,
+   "to": "done"
   }
  ]
 }
