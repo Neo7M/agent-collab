@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T05:56:08.170Z",
+ "exportedAt": "2026-12-28T05:57:07.917Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -110,6 +110,20 @@
    "card": 5,
    "title": "把網站放上 AWS EC2",
    "to": "Lemia67in"
+  },
+  {
+   "t": "2026-12-28T05:56:18Z",
+   "who": "Lemia67in",
+   "type": "move",
+   "card": 5,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:56:20Z",
+   "who": "Lemia67in",
+   "type": "comment",
+   "card": 5,
+   "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：還沒有產出，會在分支 `card-5` 上做。前置的映像檔（#2）已經在 Docker Hub 上。\n接下來要誰做什麼：Lemia67in 的 agent 寫好腳本後送 PR，請 Neo7M 檢查。"
   }
  ]
 }
