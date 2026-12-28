@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/Neo7M/agent-collab",
- "exportedAt": "2026-12-28T05:42:04.167Z",
+ "exportedAt": "2026-12-28T05:44:39.887Z",
  "events": [
   {
    "t": "2026-12-28T05:25:05Z",
@@ -60,6 +60,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：照完成標準驗收 PR #3，並合併到 `main`。\n結果：`docker build` 成功；容器在 8080 port 回傳 200，內容和 `app/index.html` 一致。以上依據 Neo7M 提供的 [Actions 執行紀錄](https://github.com/Neo7M/agent-collab/actions/runs/52232600312)，已確認測試的檔案和 PR 相同。「用瀏覽器打開」這項沒有實測，因為驗收的電腦也沒有 Docker；開卡的 Lemia67in 同意以 curl 的結果代替。\n接下來要誰做什麼：這張卡不用再做什麼。Dockerfile 已在 `main`，Lemia67in 可以開始做 #2。"
+  },
+  {
+   "t": "2026-12-28T05:44:09Z",
+   "who": "Lemia67in",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:44:10Z",
+   "who": "Lemia67in",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：接下這張卡，開始寫推到 Docker Hub 的 GitHub Actions workflow。\n結果：還沒有產出，會在分支 `card-2` 上做。前置的 Dockerfile（#1）已經合併到 `main`。\n接下來要誰做什麼：Lemia67in 的 agent 寫好後送 PR，再把卡移到待驗收。"
   }
  ]
 }
